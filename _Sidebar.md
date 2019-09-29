@@ -1,15 +1,9 @@
-### Configuration
-
-***
-
+## Configuration
 * Tool Groups
 * Stats Sections
 * Reward Sections
 
-### Other
-
-***
-
+## Other
 * Permissions
 * Combining Tools
 * Installation Guide
