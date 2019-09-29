@@ -1,3 +1,4 @@
+![](https://i.imgur.com/NIxX8Uy.png)
 ## Configuration
 * [Tool Groups](https://github.com/Andrew-Miner/ToolStats/wiki/Tool-Groups)
 * [Stats Sections](https://github.com/Andrew-Miner/ToolStats/wiki/Stats-Sections)
