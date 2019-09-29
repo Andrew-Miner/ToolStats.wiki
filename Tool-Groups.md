@@ -1,5 +1,29 @@
-## What is a Tool Group?
-Placeholder sentence is not long enough and I want to have a good example of what it will look like.
+Tool Groups are how ToolStats understands which tools to track. They consist of 3 main parts: the tools to track, the stats to track, and what rewards to give. When you first load ToolStats the configuration file will have 5 Tool Groups by default. These 5 groups are set up to keep track of all of Minecraft's regular tools and weapons. You can create your own or customize these default groups to your liking.
+
+Each Tool Group can either be located in the config.yml file under the "Tool Groups" section, or a .yml file with the same name as the Tool Group. If you plan on adding a lot of Rewards or you just don't like a cluttered config.yml it's recommended that you move each Tool Group to its own .yml file.
+## Tool List
+![Example](https://i.imgur.com/1tRVpMg.png)
+
+Each group has its own list of tools to track under the "Tools" section. These tools can be any Minecraft material found on [this page of the Spigot Documentation](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Tools do not have to be unique across Tool Groups. Multiple Tool Groups can track the same tool. For example, by default both the Weapon group and the Axe group track Axes because they are defined as weapons on the Minecraft Wiki.
+
+## Tracking Stats
+Tool Groups can track 3 different types of statistics. They are what blocks have been destroyed, what mobs have been killed, and what blocks have been tilled. Each of these types of statistics shows up as a different list on the tools lore and each list has its own header/title. Along with the header, there are a few options that are available to be customized.
+* Track Stats
+
+    This option can either be true or false and sets whether or not a specific stat type is enabled.
+* Header
+
+    This option sets the title of a specific stat types lore. You can customize the color and style of the header with these [color codes](http://i.imgur.com/qYO7cJB.png) each prefixed by the character '&'.
+* Color
+
+    This option determines the color of the list of statistics in each tools' lore and serves as a default value for both the header color and the Count Color option. You can customize the color and style using these [color codes](http://i.imgur.com/qYO7cJB.png) each prefixed by the character '&'.
+* Count Color
+
+    This option is the color of the actual statistical value in each tools' lore. You can customize the color and style using these [color codes](http://i.imgur.com/qYO7cJB.png) each prefixed by the character '&'.
+* Update Preexisting Tools
+
+    Can I type here?
+
 #### Tracking Blocks Destroyed
 This is where I will explain how to use the Blocks Destroyed StatSection.
 #### Tracking Mobs Killed
