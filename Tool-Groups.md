@@ -1,4 +1,4 @@
-Tool Groups are how ToolStats understands which tools to track. They consist of 3 main parts: the tools to track, the stats to track, and what rewards to give. When you first load ToolStats the configuration file will have 5 Tool Groups by default. These 5 groups are set up to keep track of all of Minecraft's regular tools and weapons. You can create your own or customize these default groups to your liking.
+Tool Groups are how Tool Stats understands which tools to track. They consist of 3 main parts: the tools to track, the stats to track, and what rewards to give. When you first load ToolStats the configuration file will have 5 Tool Groups by default. These 5 groups are set up to keep track of all of Minecraft's regular tools and weapons. You can create your own or customize these default groups to your liking.
 
 Each Tool Group can either be located in the config.yml file under the "Tool Groups" section, or a .yml file with the same name as the Tool Group. If you plan on adding a lot of Rewards or you just don't like a cluttered config.yml it's recommended that you move each Tool Group to its own .yml file.
 ## Tool List
