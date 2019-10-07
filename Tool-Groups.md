@@ -25,10 +25,10 @@ Tool Groups can track 3 different types of statistics. They are what blocks have
     This option determines whether or not tools that are missing tracking data should be kept track of. A tool could be missing data for a number of reasons. For example, tools that are created before you install Tool Stats onto your server won't have any tracking data. **This option is set to true by default and therefore doesn't need to be included in your config.**
 
 #### Tracking Blocks Destroyed
-This is where I will explain how to use the Blocks Destroyed StatSection.
+![Blocks Destroyed Config Example](https://i.imgur.com/VwgyXuX.png)
 #### Tracking Mobs Killed
-This is where I will explain how to use the Mobs Killed StatSection.
+![Mobs Killed Config Example](https://i.imgur.com/5hCgMv7.png)
 #### Tracking Blocks Tilled
-This is where I will explain how to use the Blocks Tilled StatsSection.
+![Blocks Tilled Config Example](https://i.imgur.com/wz5j9HK.png)
 ## Creating a Tool Group
 Placeholder sentence is not long enough and I want to have a good example of what it will look like.
