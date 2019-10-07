@@ -7,7 +7,7 @@ Each Tool Group can either be located in the config.yml file under the "Tool Gro
 Each group has its own list of tools to track under the "Tools" section. These tools can be any Minecraft material found on [this page of the Spigot Documentation](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Tools do not have to be unique across Tool Groups. Multiple Tool Groups can track the same tool. For example, by default both the Weapon group and the Axe group track Axes because they are defined as weapons on the Minecraft Wiki.
 
 ## Tracking Stats
-Tool Groups can track 3 different types of statistics. They are what blocks have been destroyed, what mobs have been killed, and what blocks have been tilled. Each of these types of statistics shows up as a different list on the tools lore and each list has its own header/title. Along with the header, there are a few options that are available to be customized.
+Tool Groups can track 3 different types of statistics. They are what blocks have been destroyed, what mobs have been killed, and what blocks have been tilled. Each of these types shows up as a different list on the tools lore and each list has its own header/title. Along with the header, there are a few options that are available to be customized:
 * Track Stats
 
     This option can either be true or false and sets whether or not a specific stat type is enabled.
