@@ -22,7 +22,7 @@ Tool Groups can track 3 different types of statistics. They are what blocks have
     This option is the color of the actual statistical value in each tools' lore. You can customize the color and style using these [color codes](http://i.imgur.com/qYO7cJB.png) each prefixed by the character '&'.
 * Update Preexisting Tools
 
-    Can I type here?
+    This option determines whether or not tools that were created before you installed Tool Stats onto your server should be tracked. It is set to true by default and therefore doesn't needed to be included in your config.
 
 #### Tracking Blocks Destroyed
 This is where I will explain how to use the Blocks Destroyed StatSection.
