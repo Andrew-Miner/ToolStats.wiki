@@ -38,7 +38,7 @@ Each Reward has multiple options that need to be configured. These options are:
 
     The "List" section is a list of enchantments that are given to the player. Each item on the list is an enchantment name followed by a colon (:) and the level of the enchantment. For example, if you wanted to give the player Mending III you would put "Mending:3" on the "List". Enchantments can be any Minecraft Enchantment found on [this page of the Spigot documentation.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
 
-Enchantments are optional and can be left out of the config.
+    Enchantments are optional and can be left out of the config.
 
 * Commands
 
