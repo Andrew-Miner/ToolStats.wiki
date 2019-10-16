@@ -36,9 +36,15 @@ In addition to tracking blocks, the "Blocks Destroyed" section can also track th
 
 In order to track what mobs a tool has killed, you must add the "Mobs Killed" section to your Tool Group's config (see image above). The "Mobs Killed" section includes a list called "Entity Types". This list is where you put the mobs you want to track. These mobs can be any Minecraft EntityType found on [this page of the Spigot documentation](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
 
-In addition to tracking blocks, the "Mobs Killed" section can also track the **number of players killed**, the **number of hostile mobs killed**, the **number of Animals killed**, and the **total number of entities killed**. In order to track these statistics you just have to add **"Player"**, **"Hostile"**, **"Animal"**, and **"Total"** to your "Entity Types" list, respectively.
+In addition to tracking specific mobs, the "Mobs Killed" section can also track the **number of players killed**, the **number of hostile mobs killed**, the **number of Animals killed**, and the **total number of entities killed**. In order to track these statistics you just have to add **"Player"**, **"Hostile"**, **"Animal"**, and **"Total"** to your "Entity Types" list, respectively.
 
 #### Tracking Blocks Tilled
 ![Blocks Tilled Config Example](https://i.imgur.com/wz5j9HK.png)
+
+In order to track what blocks a tool has tilled, you must add the "Blocks Tilled" section to your Tool Group's config (see image above). The "Blocks Tilled" section includes a list called "Materials". This list is where you put the blocks you want to track. These blocks can be any Minecraft material found on [this page of the Spigot documentation](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+
+In addition to tracking blocks, the "Blocks Tilled" section can also track the **total number of blocks tilled** by adding the word **"Total"** to the "Materials" list.
+
+**Note:** If you add blocks that cannot be tilled to the Materials list then a player can right-click that block as much as they want in order to increase their tool's statistics.
 ## Creating a Tool Group
 Placeholder sentence is not long enough and I want to have a good example of what it will look like.
