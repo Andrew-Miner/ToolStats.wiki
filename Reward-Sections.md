@@ -10,27 +10,27 @@ If you skip a number then Tool Stats will fail to recognize Rewards after that n
 ## Configuration
 Each Reward has multiple options that need to be configured. These options are:
 
-* Enabled
+* **Enabled**
 
     This option can either be true or false and sets whether or not this reward is active.
 
-* Requirements
+* **Requirements**
 
     Each reward has a list of requirements that must be met before a player is rewarded. Each item in this list is a block/mob followed by a colon (:) and the stat requirement for that block/mob. For example, if you wanted to reward a player for killing 100 Creepers you would create a Reward and add "Creeper:100" to the Requirements list. This also works for keywords like "Total". E.g. "Total:500" would reward a player after they've mined 500 blocks (or killed 500 mobs depending on the stat section).
 
-* Sound
+* **Sound**
 
     This option is the sound that gets played when a player receives this Reward. These sounds can be any Minecraft Sound found on [this page of the Spigot documentation.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html). Sounds are optional and can be left out of the config.
 
-* Exp Levels
+* **Exp Levels**
 
     This option is the number of experience levels a player is given when they receive this reward. Exp Levels are optional and can be left out of the config.
 
-* Exp Points
+* **Exp Points**
 
     This option is the number of experience points a player is given when they receive this reward. Exp Points are optional and can be left out of this config.
 
-* Enchantments
+* **Enchantments**
 
     This section of the Reward determines what enchantments to give to a player and has two subsections: "Ignore Incompatible" and "List". 
 
@@ -40,10 +40,10 @@ Each Reward has multiple options that need to be configured. These options are:
 
     Enchantments are optional and can be left out of the config.
 
-* Commands
+* **Commands**
 
     The "Commands" section is a list of commands that get executed when a player receives this reward. If you want to include the player's name in a command (e.g. "/tell BanditMan Hi") you can use **%player%** as a placeholder for their name (e.g. "/tell %player% Hi"). Commands are optional and can be left out of the config.
 
-* Items
+* **Items**
 
     The "Items" section is a list of items that are given to the player when they receive this reward. Each entry on this list is an item followed by a colon (:) and a number that determines how much of said item to give to the player. For example, if you wanted to give a player 30 torches you would at "Torch:30" to the "Items" list. Items can be any Minecraft Material found on [this page of the Spigot documentation.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) Items are optional and can be left out of the config.
