@@ -7,6 +7,8 @@ Each Tool Group can either be located in the config.yml file under the "Tool Gro
 
 Tool Stats needs to be told the name of each Tool Group in order to keep track of them. This is because Tool Groups can have any name of your choice. So when you create a new Tool Group you must first register it in Tool Stats configuration file, under the "Tool Group Names" section. Simply put the name of your Tool Group on this list and you're done.
 
+If you register a Tool Group that has not been created yet and start your server Tool Stats will generate the config of your new Tool Group with default values.
+
 ## Tool List
 ![Example](https://i.imgur.com/1tRVpMg.png)
 
