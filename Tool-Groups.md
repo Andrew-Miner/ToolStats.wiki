@@ -4,6 +4,7 @@ Each Tool Group can either be located in the config.yml file under the "Tool Gro
 
 ## Registering a Tool Group
 ![Registering Example](https://i.imgur.com/5ZaNjTR.png)
+
 Tool Stats needs to be told the name of each Tool Group in order to keep track of them. This is because Tool Groups can have any name of your choice. So when you create a new Tool Group you must first register it in Tool Stats configuration file, under the "Tool Group Names" section. Simply put the name of your Tool Group on this list and you're done.
 
 ## Tool List
