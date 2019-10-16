@@ -1,1 +1,1 @@
-Placeholder Text.
+Tool Stats allows you to set up rewards for reaching certain statistical milestones (e.g. killing your 100th Creeper or mining your 1st Diamond). Each stat section ("Blocks Destroyed", "Mobs Killed", "Blocks Tilled") has its own list of Rewards, and each Tool Group can have as many Rewards as desired.
