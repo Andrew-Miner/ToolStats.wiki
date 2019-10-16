@@ -29,7 +29,7 @@ Tool Groups can track 3 different types of statistics. They are what blocks have
 
 In order to track what blocks a tool has destroyed you must add the "Blocks Destroyed" section to your Tool Group's config (see image above). The "Blocks Destroyed" section includes a list called "Materials". This list is where you put the blocks you want to track. These blocks can be any Minecraft material found on [this page of the Spigot documentation](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 
-In addition to tracking blocks, the "Blocks Destroyed" section can track the **total number of blocks destroyed** and the **number of blocks destroyed that are not already being tracked by name**. In order to track these two types of statistics you just have to add **"Total"** and **"Other"** to your "Materials" list.
+In addition to tracking blocks, the "Blocks Destroyed" section can also track the **total number of blocks destroyed** and the **number of blocks destroyed that are not already being tracked by name**. In order to track these two statistics you just have to add **"Total"** and **"Other"** to your "Materials" list.
 #### Tracking Mobs Killed
 ![Mobs Killed Config Example](https://i.imgur.com/5hCgMv7.png)
 #### Tracking Blocks Tilled
