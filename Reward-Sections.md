@@ -43,7 +43,7 @@ Each Reward has multiple options that need to be configured. These options are:
 
 * **Commands**
 
-    The "Commands" section is a list of commands that get executed when a player receives this reward. If you want to include the player's name in a command (e.g. "/tell BanditMan Hi") you can use **%player%** as a placeholder for their name (e.g. "/tell %player% Hi"). Commands are optional and can be left out of the config.
+    The "Commands" section is a list of commands that get executed when a player receives this reward. If you want to include the player's name in a command (e.g. "/tell BanditMan Hi") you can use **%player%** as a placeholder for their name (e.g. "/tell %player% Hi"). Commands are optional and can be left out of the config. You can customize the color and style of commands using these [color codes](http://i.imgur.com/qYO7cJB.png) each prefixed by the character '&'.
 
 * **Items**
 
