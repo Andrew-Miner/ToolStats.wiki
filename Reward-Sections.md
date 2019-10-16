@@ -8,6 +8,7 @@ Each stat section ("Blocks Destroyed", "Mobs Killed", "Blocks Tilled") has its o
 If you skip a number then Tool Stats will fail to recognize Rewards after that number. E.g. if you have "Reward1", "Reward2", "Reward4", and "Reward5" then Tool Stats will recognize "Reward1" and "Reward2" but not "Reward4" and "Reward5".
 
 ## Configuration
+![Reward Example With All Options](https://i.imgur.com/8a9Av12.png)
 Each Reward has multiple options that need to be configured. These options are:
 
 * **Enabled**
