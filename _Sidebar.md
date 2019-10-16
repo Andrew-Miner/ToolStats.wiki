@@ -1,6 +1,6 @@
 ## Configuration
 * [Tool Groups](https://github.com/Andrew-Miner/ToolStats/wiki/Tool-Groups)
-* [Rewards](https://github.com/Andrew-Miner/ToolStats/wiki/Reward-Sections)
+* [Rewards](https://github.com/Andrew-Miner/ToolStats/wiki/Rewards)
 * [Config Examples](https://github.com/Andrew-Miner/ToolStats/wiki/Config-Examples)
 
 ## Other
