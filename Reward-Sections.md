@@ -17,7 +17,7 @@ Each Reward has multiple options that need to be configured. These options are:
 
 * **Requirements**
 
-    Each reward has a list of requirements that must be met before a player is rewarded. Each item in this list is a block/mob followed by a colon (:) and the stat requirement for that block/mob. For example, if you wanted to reward a player for killing 100 Creepers you would create a Reward and add "Creeper:100" to the Requirements list. This also works for keywords like "Total". E.g. "Total:500" would reward a player after they've mined 500 blocks (or killed 500 mobs depending on the stat section).
+    Each reward has a list of requirements that must be met before a player is rewarded. Each item in this list is a block/mob followed by a colon (:) and the stat requirement for that block/mob. For example, if you wanted to reward a player for killing 100 Creepers you would create a Reward and add "Creeper:100" to the "Requirements" list. This also works for keywords like "Total". E.g. "Total:500" would reward a player after they've mined 500 blocks (or killed 500 mobs depending on the stat section).
 
 * **Sound**
 
