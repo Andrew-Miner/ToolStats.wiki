@@ -16,19 +16,19 @@ Each group has its own list of tools to track under the "Tools" section. These t
 
 ## Tracking Stats
 Tool Groups can track 3 different types of statistics. They are what blocks have been destroyed, what mobs have been killed, and what blocks have been tilled. Each of these types shows up as a different list on the tools lore and each list has its own header/title. Along with the header, there are a few options that are available to be customized:
-* Track Stats
+* **Track Stats**
 
     This option can either be true or false and sets whether or not a specific stat type is enabled.
-* Header
+* **Header**
 
     This option sets the title of a specific stat types lore. You can customize the color and style of the header with these [color codes](http://i.imgur.com/qYO7cJB.png) each prefixed by the character '&'.
-* Color
+* **Color**
 
     This option determines the color of the list of statistics in each tools' lore and serves as a default value for both the header color and the Count Color option. You can customize the color and style using these [color codes](http://i.imgur.com/qYO7cJB.png) each prefixed by the character '&'.
-* Count Color
+* **Count Color**
 
     This option is the color of the actual statistical value in each tools' lore. You can customize the color and style using these [color codes](http://i.imgur.com/qYO7cJB.png) each prefixed by the character '&'.
-* Update Preexisting Tools
+* **Update Preexisting Tools**
 
     This option determines whether or not tools that are missing tracking data should be kept track of. A tool could be missing data for a number of reasons. For example, tools that are created before you install Tool Stats onto your server won't have any tracking data. **This option is set to true by default and therefore doesn't need to be included in your config.**
 
