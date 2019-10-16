@@ -9,3 +9,12 @@ If you skip a number then Tool Stats will fail to recognize Rewards after that n
 
 ## Configuration
 Each Reward has multiple options that need to be configured. These options are:
+
+* Enabled
+* Requirements
+* Sound
+* Exp Levels
+* Exp Points
+* Enchantments
+* Commands
+* Items
