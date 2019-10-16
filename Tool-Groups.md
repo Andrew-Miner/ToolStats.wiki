@@ -1,6 +1,11 @@
 Tool Groups are how Tool Stats understands which tools to track. They consist of 3 main parts: the tools to track, the stats to track, and what rewards to give. When you first load ToolStats the configuration file will have 5 Tool Groups by default. These 5 groups are set up to keep track of all of Minecraft's regular tools and weapons. You can create your own or customize these default groups to your liking.
 
 Each Tool Group can either be located in the config.yml file under the "Tool Groups" section, or a .yml file with the same name as the Tool Group. If you plan on adding a lot of Rewards or you just don't like a cluttered config.yml it's recommended that you move each Tool Group to its own .yml file.
+
+## Registering a Tool Group
+![Registering Example](https://i.imgur.com/5ZaNjTR.png)
+Tool Stats needs to be told the name of each Tool Group in order to keep track of them. This is because Tool Groups can have any name of your choice. So when you create a new Tool Group you must first register it in Tool Stats configuration file, under the "Tool Group Names" section. Simply put the name of your Tool Group on this list and you're done.
+
 ## Tool List
 ![Example](https://i.imgur.com/1tRVpMg.png)
 
@@ -46,5 +51,3 @@ In order to track what blocks a tool has tilled, you must add the "Blocks Tilled
 In addition to tracking blocks, the "Blocks Tilled" section can also track the **total number of blocks tilled** by adding the word **"Total"** to the "Materials" list.
 
 **Note:** If you add blocks that cannot be tilled to the Materials list then a player can right-click that block as much as they want in order to increase their tool's statistics.
-## Creating a Tool Group
-Placeholder sentence is not long enough and I want to have a good example of what it will look like.
