@@ -21,7 +21,7 @@ Each Reward has multiple options that need to be configured. These options are:
 
 * **Sound**
 
-    This option is the sound that gets played when a player receives this Reward. These sounds can be any Minecraft Sound found on [this page of the Spigot documentation.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html). Sounds are optional and can be left out of the config.
+    This option is the sound that gets played when a player receives this Reward. These sounds can be any Minecraft Sound found on [this page of the Spigot documentation.](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) Sounds are optional and can be left out of the config.
 
 * **Exp Levels**
 
