@@ -1,4 +1,49 @@
-## 
+## Basic Reward Example
+```yaml
+
+Tool Group Names:
+  - DiamondRewards
+Tool Groups:
+  DiamondRewards:
+    Tools:
+      - IRON_PICKAXE
+      - DIAMOND_PICKAXE
+    Blocks Destroyed:
+      Color: '&7'
+      Count Color: '&f'
+      Track Stats: true
+      Update Preexisting Tools: true
+      Header: 'Mined Ore'
+      Materials:
+        - DIAMOND_ORE
+        - Total
+      Reward1:
+        Enabled: true
+        Requirements:
+          - DIAMOND_ORE:1
+        Sound: BLOCK_ANVIL_USE
+        Exp Levels: 5
+        Commands:
+          - 'tell %player% &e&lExperience Gained: &r&fMine Your First Diamond'
+      Reward2:
+        Enabled: true
+        Requirements:
+          - DIAMOND_ORE:50
+        Sound: BLOCK_ANVIL_USE
+        Exp Levels: 10
+        Commands:
+          - 'tell %player% &e&lExperience Gained: &r&fMine 50 Diamonds'
+      Reward3:
+        Enabled: true
+        Requirements:
+          - DIAMOND_ORE:100
+        Sound: BLOCK_ANVIL_USE
+        Exp Levels: 30
+        Commands:
+          - 'tell %player% &e&lExperience Gained: &r&fMine 100 Diamonds'
+
+```
+
 
 ## Default Config
 ```yaml
