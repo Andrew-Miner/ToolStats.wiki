@@ -1,5 +1,6 @@
 ## Default Config
 ```yaml
+
 Tool Group Names:
 - PickAxe
 - Axe
