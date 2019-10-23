@@ -1,133 +1,135 @@
+## 
+
 ## Default Config
 ```yaml
 
 Tool Group Names:
-- PickAxe
-- Axe
-- Shovel
-- Hoe
-- Weapons
+  - PickAxe
+  - Axe
+  - Shovel
+  - Hoe
+  - Weapons
 Tool Groups:
   PickAxe:
     Delete Untracked Stats: true
     Tools:
-    - WOODEN_PICKAXE
-    - STONE_PICKAXE
-    - IRON_PICKAXE
-    - GOLDEN_PICKAXE
-    - DIAMOND_PICKAXE
+       - WOODEN_PICKAXE
+       - STONE_PICKAXE
+       - IRON_PICKAXE
+       - GOLDEN_PICKAXE
+       - DIAMOND_PICKAXE
     Blocks Destroyed:
       Color: '&7'
       Count Color: '&f'
       Track Stats: true
       Update Preexisting Tools: true
-      Header: Blocks Mined
+      Header: 'Blocks Mined'
       Materials:
-      - STONE
-      - COAL_ORE
-      - IRON_ORE
-      - GOLD_ORE
-      - DIAMOND_ORE
-      - EMERALD_ORE
-      - REDSTONE_ORE
-      - LAPIS_ORE
-      - Total
+        - STONE
+        - COAL_ORE
+        - IRON_ORE
+        - GOLD_ORE
+        - DIAMOND_ORE
+        - EMERALD_ORE
+        - REDSTONE_ORE
+        - LAPIS_ORE
+        - Total
   Axe:
     Delete Untracked Stats: true
     Tools:
-    - WOODEN_AXE
-    - STONE_AXE
-    - IRON_AXE
-    - GOLDEN_AXE
-    - DIAMOND_AXE
+      - WOODEN_AXE
+      - STONE_AXE
+      - IRON_AXE
+      - GOLDEN_AXE
+      - DIAMOND_AXE
     Blocks Destroyed:
       Color: '&7'
       Count Color: '&f'
       Track Stats: true
       Update Preexisting Tools: true
-      Header: Blocks Chopped
+      Header: 'Blocks Chopped'
       Materials:
-      - OAK_LOG
-      - BIRCH_LOG
-      - ACACIA_LOG
-      - JUNGLE_LOG
-      - SPRUCE_LOG
-      - DARK_OAK_LOG
-      - Total
+        - OAK_LOG
+        - BIRCH_LOG
+        - ACACIA_LOG
+        - JUNGLE_LOG
+        - SPRUCE_LOG
+        - DARK_OAK_LOG
+        - Total
   Shovel:
     Delete Untracked Stats: true
     Tools:
-    - WOODEN_SHOVEL
-    - STONE_SHOVEL
-    - IRON_SHOVEL
-    - GOLDEN_SHOVEL
-    - DIAMOND_SHOVEL
+      - WOODEN_SHOVEL
+      - STONE_SHOVEL
+      - IRON_SHOVEL
+      - GOLDEN_SHOVEL
+      - DIAMOND_SHOVEL
     Blocks Destroyed:
       Color: '&7'
       Count Color: '&f'
       Track Stats: true
       Update Preexisting Tools: true
-      Header: Blocks Dug
+      Header: 'Blocks Dug'
       Materials:
-      - DIRT
-      - CLAY
-      - SAND
-      - SNOW
-      - PODZOL
-      - GRAVEL
-      - MYCELIUM
-      - SOUL_SAND
-      - GRASS_BLOCK
-      - Total
+        - DIRT
+        - CLAY
+        - SAND
+        - SNOW
+        - PODZOL
+        - GRAVEL
+        - MYCELIUM
+        - SOUL_SAND
+        - GRASS_BLOCK
+        - Total
   Hoe:
     Delete Untracked Stats: true
     Tools:
-    - WOODEN_HOE
-    - STONE_HOE
-    - IRON_HOE
-    - GOLDEN_HOE
-    - DIAMOND_HOE
-    Blocks Tilled:
+      - WOODEN_HOE
+      - STONE_HOE
+      - IRON_HOE
+      - GOLDEN_HOE
+      - DIAMOND_HOE
+    Blocks Destroyed:
       Color: '&7'
       Count Color: '&f'
       Track Stats: true
       Update Preexisting Tools: true
-      Header: Blocks Tilled
+      Header: 'Blocks Tilled'
       Materials:
-      - DIRT
-      - COARSE_DIRT
-      - GRASS_PATH
-      - GRASS_BLOCK
-      - Total
+        - DIRT
+        - COARSE_DIRT
+        - GRASS_PATH
+        - GRASS_BLOCK
+        - Total
   Weapons:
     Delete Untracked Stats: true
     Tools:
-    - WOODEN_AXE
-    - STONE_AXE
-    - IRON_AXE
-    - GOLDEN_AXE
-    - DIAMOND_AXE
-    - WOODEN_SWORD
-    - STONE_SWORD
-    - IRON_SWORD
-    - GOLDEN_SWORD
-    - DIAMOND_SWORD
-    - BOW
-    - CROSSBOW
-    - TRIDENT
+      - WOODEN_AXE
+      - STONE_AXE
+      - IRON_AXE
+      - GOLDEN_AXE
+      - DIAMOND_AXE
+      - WOODEN_SWORD
+      - STONE_SWORD
+      - IRON_SWORD
+      - GOLDEN_SWORD
+      - DIAMOND_SWORD
+      - BOW
+      - CROSSBOW
+      - TRIDENT
     Mobs Killed:
       Color: '&7'
       Count Color: '&f'
       Track Stats: true
       Update Preexisting Tools: true
-      Header: Mobs Killed
+      Header: 'Mobs Killed'
       Entity Types:
-      - SPIDER
-      - ZOMBIE
-      - CREEPER
-      - SKELETON
-      - ENDERMAN
-      - Player
-      - Total
+        - SPIDER
+        - ZOMBIE
+        - CREEPER
+        - SKELETON
+        - ENDERMAN
+        - Player
+        - Total
 
 ```
