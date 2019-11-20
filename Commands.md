@@ -6,3 +6,5 @@ In order to keep commands simple, every Tool Stats command starts with "ts". In 
     Reloads all of the configuration files. By default, only operators can use this command.
 
 * Show (`/ts show`)
+
+* Hide (`/ts hide`)
