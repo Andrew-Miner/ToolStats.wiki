@@ -1,1 +1,1 @@
-Placeholder Text.
+![Example of combining tools.](https://i.imgur.com/oBSUHDK.png)
