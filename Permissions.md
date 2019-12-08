@@ -1,5 +1,3 @@
-In order to keep commands simple, every Tool Stats command starts with "ts"; every command follows this format: /ts <command>
-
 * `toolstats.track.*`
     
     Gives player permissions to track statistics for all tool groups.
