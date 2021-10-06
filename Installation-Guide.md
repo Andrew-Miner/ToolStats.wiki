@@ -1,1 +1,1 @@
-Placeholder Text.
+Simply drag and drop the Tool Stats jar file into the plugin folder of your Minecraft server. Then restart or /reload your server. Tool Stats will generate a default config file that will track all weapons and tools. This config file can be further customized to your liking. You can find more information about the config file and how to customize it on this wiki.
